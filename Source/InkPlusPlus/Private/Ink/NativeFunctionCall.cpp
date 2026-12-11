@@ -130,7 +130,7 @@ TSharedPtr<Ink::FObject> Ink::FNativeFunctionCall::Call(const TArray<TSharedPtr<
 		case Ink::EValueType::List:
 			return Call<Ink::FInkList>(coercedParameters);
 		default:
-			UE_LOG(InkPlusPlus, Error, TEXT("NativeFunctionCall : coerced parameters type %d is unexpected!"), coercedType);
+			UE_LOG(InkPlusPlus, Error, TEXT("NativeFunctionCall : coerced parameters type %d is unexpected!"), static_cast<int32>(coercedType));
 			break;
 	}
 
